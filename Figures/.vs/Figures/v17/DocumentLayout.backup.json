@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Netology\\multiFolder\\Figures\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Figures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Figures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Rhombus.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Rhombus.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Rectangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Rectangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Parallelogram.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Parallelogram.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Triangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Triangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Square.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Square.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\EquilateralTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:EquilateralTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\IsoscelesTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:IsoscelesTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\RightTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:RightTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Quadrilateral.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Quadrilateral.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Quadrilateral.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Quadrilateral.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Figure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Figure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Rhombus.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Rhombus.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Parallelogram.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Parallelogram.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Square.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Square.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Triangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Triangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\RightTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:RightTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\EquilateralTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:EquilateralTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\IsoscelesTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:IsoscelesTriangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|E:\\Netology\\multiFolder\\Figures\\Figure.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B918DF79-AA7B-4508-9603-235F10427A99}|Figures.vcxproj|solutionrelative:Figure.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Figure.h",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Figure.h",
+              "RelativeDocumentMoniker": "Figure.h",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Figure.h",
+              "RelativeToolTip": "Figure.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T19:25:50.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Quadrilateral.h",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Quadrilateral.h",
+              "RelativeDocumentMoniker": "Quadrilateral.h",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Quadrilateral.h",
+              "RelativeToolTip": "Quadrilateral.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T19:27:43.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Quadrilateral.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Quadrilateral.cpp",
+              "RelativeDocumentMoniker": "Quadrilateral.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Quadrilateral.cpp",
+              "RelativeToolTip": "Quadrilateral.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:27:36.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Rectangle.h",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Rectangle.h",
+              "RelativeDocumentMoniker": "Rectangle.h",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Rectangle.h",
+              "RelativeToolTip": "Rectangle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T19:27:52.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Rectangle.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Rectangle.cpp",
+              "RelativeDocumentMoniker": "Rectangle.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Rectangle.cpp",
+              "RelativeToolTip": "Rectangle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:27:57.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Square.h",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Square.h",
+              "RelativeDocumentMoniker": "Square.h",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Square.h",
+              "RelativeToolTip": "Square.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T19:28:10.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Square.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Square.cpp",
+              "RelativeDocumentMoniker": "Square.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Square.cpp",
+              "RelativeToolTip": "Square.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:28:06.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Parallelogram.h",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Parallelogram.h",
+              "RelativeDocumentMoniker": "Parallelogram.h",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Parallelogram.h",
+              "RelativeToolTip": "Parallelogram.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T19:28:20.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Parallelogram.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Parallelogram.cpp",
+              "RelativeDocumentMoniker": "Parallelogram.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Parallelogram.cpp",
+              "RelativeToolTip": "Parallelogram.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:28:24.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Rhombus.h",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Rhombus.h",
+              "RelativeDocumentMoniker": "Rhombus.h",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Rhombus.h",
+              "RelativeToolTip": "Rhombus.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T19:28:37.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rhombus.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Rhombus.cpp",
+              "RelativeDocumentMoniker": "Rhombus.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Rhombus.cpp",
+              "RelativeToolTip": "Rhombus.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:28:32.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Figures.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Figures.cpp",
+              "RelativeDocumentMoniker": "Figures.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Figures.cpp",
+              "RelativeToolTip": "Figures.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:25:35.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EquilateralTriangle.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\EquilateralTriangle.cpp",
+              "RelativeDocumentMoniker": "EquilateralTriangle.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\EquilateralTriangle.cpp*",
+              "RelativeToolTip": "EquilateralTriangle.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:27:21.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RightTriangle.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\RightTriangle.cpp",
+              "RelativeDocumentMoniker": "RightTriangle.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\RightTriangle.cpp",
+              "RelativeToolTip": "RightTriangle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:27:09.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IsoscelesTriangle.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\IsoscelesTriangle.cpp",
+              "RelativeDocumentMoniker": "IsoscelesTriangle.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\IsoscelesTriangle.cpp",
+              "RelativeToolTip": "IsoscelesTriangle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:26:52.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Triangle.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Triangle.cpp",
+              "RelativeDocumentMoniker": "Triangle.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Triangle.cpp",
+              "RelativeToolTip": "Triangle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:27:02.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EquilateralTriangle.h",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\EquilateralTriangle.h",
+              "RelativeDocumentMoniker": "EquilateralTriangle.h",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\EquilateralTriangle.h",
+              "RelativeToolTip": "EquilateralTriangle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T19:27:27.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IsoscelesTriangle.h",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\IsoscelesTriangle.h",
+              "RelativeDocumentMoniker": "IsoscelesTriangle.h",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\IsoscelesTriangle.h",
+              "RelativeToolTip": "IsoscelesTriangle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T19:26:30.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RightTriangle.h",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\RightTriangle.h",
+              "RelativeDocumentMoniker": "RightTriangle.h",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\RightTriangle.h",
+              "RelativeToolTip": "RightTriangle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T19:26:19.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Triangle.h",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Triangle.h",
+              "RelativeDocumentMoniker": "Triangle.h",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Triangle.h",
+              "RelativeToolTip": "Triangle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T19:25:58.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Figure.cpp",
+              "DocumentMoniker": "E:\\Netology\\multiFolder\\Figures\\Figure.cpp",
+              "RelativeDocumentMoniker": "Figure.cpp",
+              "ToolTip": "E:\\Netology\\multiFolder\\Figures\\Figure.cpp",
+              "RelativeToolTip": "Figure.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T19:26:57.098Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

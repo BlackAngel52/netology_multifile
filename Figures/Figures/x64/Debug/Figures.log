@@ -1,0 +1,17 @@
+﻿  EquilateralTriangle.cpp
+  Figure.cpp
+  Figures.cpp
+  IsoscelesTriangle.cpp
+  IsoscelesTriangle.h
+  Parallelogram.cpp
+  Quadrilateral.cpp
+  Rectangle.cpp
+  Rhombus.cpp
+  RightTriangle.cpp
+  Square.cpp
+  Triangle.cpp
+  Triangle.h
+  Создание кода...
+Figures\x64\Debug\IsoscelesTriangle.obj : warning LNK4042: объект указан более одного раза; лишние не учитываются
+Figures\x64\Debug\Triangle.obj : warning LNK4042: объект указан более одного раза; лишние не учитываются
+  Figures.vcxproj -> E:\Netology\multiFolder\Figures\x64\Debug\Figures.exe
